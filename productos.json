@@ -7,5 +7,32 @@
     "precio": 9990,
     "stock": 2,
     "imagen": "fotos/0009-cadena.webp"
+  },
+  {
+    "id": "10",
+    "nombre": "cadena turbillon",
+    "categoria": "Cadenas",
+    "detalle": "60cm · 30cm · 18g · turbillon 5mm 60cm largo y 18g de peso",
+    "precio": 2222,
+    "stock": 1,
+    "imagen": "fotos/0010-cadena-turbillon.webp"
+  },
+  {
+    "id": "7",
+    "nombre": "anillo corazon circon rojo",
+    "categoria": "Pulseras",
+    "detalle": "17mm · 2,89",
+    "precio": 10192,
+    "stock": 1,
+    "imagen": "fotos/0007-anillo-corazon-circon-rojo.webp"
+  },
+  {
+    "id": "8",
+    "nombre": "pulsera",
+    "categoria": "Pulseras",
+    "detalle": "17mm · 2,89",
+    "precio": 0,
+    "stock": 1,
+    "imagen": "fotos/0008-pulsera.webp"
   }
 ]
