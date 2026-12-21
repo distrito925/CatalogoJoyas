@@ -1,14 +1,5 @@
 [
   {
-    "id": "9",
-    "nombre": "cadena",
-    "categoria": "Cadenas",
-    "detalle": "17mm · 2,89",
-    "precio": 9990,
-    "stock": 2,
-    "imagen": "fotos/0009-cadena.webp"
-  },
-  {
     "id": "10",
     "nombre": "cadena turbillon",
     "categoria": "Cadenas",
