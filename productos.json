@@ -27,6 +27,51 @@
     "imagen": "fotos/0033-rosario-fino-plata-ley-925-avance-2027.webp"
   },
   {
+    "id": "19",
+    "nombre": "Aros Corazón Love Oro Laminado 14K - Avance 2027",
+    "categoria": "Oro Laminado",
+    "detalle": "15x16mm · 1,89 · Aros Colgantes Corazón Calado \"Love\" con Circones en Oro Laminado (Gold Filled) 14K (15 × 16 mm) Un diseño romántico, luminoso y lleno de movimiento. Estos aros colgantes de gancho marinero están elabora",
+    "precio": 7500,
+    "stock": 1,
+    "imagen": "fotos/0019-aros-coraz-n-love-oro-laminado-14k-avance-2027.webp"
+  },
+  {
+    "id": "21",
+    "nombre": "Aros Mariposa Oro Laminado 14K - Avance 2027",
+    "categoria": "Oro Laminado",
+    "detalle": "13x10mm · 1,41 · Aros Pegados Mariposa Calada con Micro - Circones en Oro Laminado (Gold Filled) 14K (13 × 10 mm) Delicadeza, brillo y ligereza en una silueta atemporal. Estos aros pegados están elaborados en oro laminad",
+    "precio": 5990,
+    "stock": 1,
+    "imagen": "fotos/0021-aros-mariposa-oro-laminado-14k-avance-2027.webp"
+  },
+  {
+    "id": "22",
+    "nombre": "Aros Mini Mariposa Oro Laminado 14K - Avance 2027",
+    "categoria": "Oro Laminado",
+    "detalle": "7x7mm · 1,04 · Aros Pegados Mini Mariposa con 4 Circones en Oro Laminado (Gold Filled) 14K (7 × 7 mm) Sutiles, luminosos y llenos de detalle. Estos aros pegados están confeccionados en oro laminado (Gold Filled) de 14 qu",
+    "precio": 4500,
+    "stock": 2,
+    "imagen": "fotos/0022-aros-mini-mariposa-oro-laminado-14k-avance-2027.webp"
+  },
+  {
+    "id": "30",
+    "nombre": "Pulsera Bismark Unisex Plata Ley 925 - Avance 2027",
+    "categoria": "Pulseras Plata",
+    "detalle": "21cm x 5mm · 3,88 · Pulsera Tejido Bismark Plano en Plata Fina Ley 925 (21 cm × 5 mm) Geometría precisa, fluidez y carácter atemporal. Esta pulsera confeccionada en plata fina ley 925 destaca por su clásico tejido Bismar",
+    "precio": 14990,
+    "stock": 1,
+    "imagen": "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "32",
+    "nombre": "Pulsera Tenis Corazón Azul Plata 925 - Avance 2027",
+    "categoria": "Pulseras Plata",
+    "detalle": "18+5cm · 3,99 · Pulsera Tenis / Riviera con Corazón Central Azul Zafiro y Cristales Aguamarina en Plata Fina Ley 925 (18 + 5 cm) Sofisticación, color intenso y destello continuo en una sola pieza. Esta pulsera estilo ten",
+    "precio": 6490,
+    "stock": 1,
+    "imagen": "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp"
+  },
+  {
     "id": "14",
     "nombre": "Argollas Huggies Caladas Filigrana Plata Ley 925 - Avance 2027",
     "categoria": "aros de plata",
@@ -43,6 +88,15 @@
     "precio": 15000,
     "stock": 1,
     "imagen": "fotos/0016-aros-colgantes-hello-kitty-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "17",
+    "nombre": "Aros Colgantes Stitch Plata Ley 925 - Avance 2027",
+    "categoria": "aros de plata",
+    "detalle": "15x17 · 3,52 · Aros Colgantes Stitch con Relieve Detallado en Plata Fina Ley 925 (15 × 17 mm) Un ícono de la cultura pop reinterpretado con la elegancia de la joyería fina. Estos aros colgantes de gancho marinero están c",
+    "precio": 11200,
+    "stock": 1,
+    "imagen": "fotos/0017-aros-colgantes-stitch-plata-ley-925-avance-2027.webp"
   },
   {
     "id": "18",
