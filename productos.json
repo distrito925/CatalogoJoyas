@@ -27,6 +27,15 @@
     "imagen": "fotos/0033-rosario-fino-plata-ley-925-avance-2027.webp"
   },
   {
+    "id": "14",
+    "nombre": "Argollas Huggies Caladas Filigrana Plata Ley 925 - Avance 2027",
+    "categoria": "aros de plata",
+    "detalle": "11x16mm · 0,92 · Argollas Huggies Ovaladas con Diseño Calado Filigrana en Plata Fina Ley 925 (11 × 16 mm) Delicadeza y comodidad absoluta para el uso diario. Estas argollas estilo huggie confeccionadas en plata fina ley ",
+    "precio": 6000,
+    "stock": 1,
+    "imagen": "fotos/0014-argollas-huggies-caladas-filigrana-plata-ley-925-avance-2027.webp"
+  },
+  {
     "id": "16",
     "nombre": "Aros Colgantes Hello Kitty Plata Ley 925 - Avance 2027",
     "categoria": "aros de plata",
@@ -43,6 +52,24 @@
     "precio": 6000,
     "stock": 1,
     "imagen": "fotos/0018-aros-coraz-n-azul-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "20",
+    "nombre": "Aros Corona Circones Plata Ley 925 - Avance 2027",
+    "categoria": "aros de plata",
+    "detalle": "19x13mm · 2,28 · Aros Corona Real con Engaste Micropavé de Circones en Plata Fina Ley 925 (19 × 13 mm) Un diseño con carácter, brillo intenso y presencia protagonista. Estos aros pegados están confeccionados en plata fin",
+    "precio": 8000,
+    "stock": 1,
+    "imagen": "fotos/0020-aros-corona-circones-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "34",
+    "nombre": "Set Aros Punto de Luz Dúo Plata Ley 925 - Avance 2027",
+    "categoria": "aros de plata",
+    "detalle": "5x5mm · 0,9 · Set Dúo de Aros Punto de Luz Redondos (Negro y Rojo Rubí) en Plata Fina Ley 925 (5 mm) Versatilidad, brillo y contraste en un solo set. Este pack incluye dos pares de aros punto de luz confeccionados en pla",
+    "precio": 7000,
+    "stock": 2,
+    "imagen": "fotos/0034-set-aros-punto-de-luz-d-o-plata-ley-925-avance-2027.webp"
   },
   {
     "id": "24",
