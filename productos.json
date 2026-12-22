@@ -1,5 +1,32 @@
 [
   {
+    "id": "29",
+    "nombre": "Collar Gota Cristal Plata Ley 925 - Avance 2027",
+    "categoria": "Collares y Gargantillas",
+    "detalle": "41+7 · 2mm · 10,21 · Collar Gargantilla Riviera V con Dije Gota en Plata Fina Ley 925 Redefine la elegancia con este deslumbrante collar de diseño Riviera en caída V. Confeccionado en plata fina 925 y embellecido con un ",
+    "precio": 22990,
+    "stock": 1,
+    "imagen": "fotos/0029-collar-gota-cristal-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "33",
+    "nombre": "Rosario Fino Plata Ley 925 - Avance 2027",
+    "categoria": "Collares y Gargantillas",
+    "detalle": "46+6 · 3mm · 2,91 · Collar Rosario Delicado en Plata Fina Ley 925 (46 cm - 3 mm) Un símbolo atemporal de fe, protección y elegancia refinada. Confeccionado en plata fina 925, este rosario destaca por sus esferas pulidas ",
+    "precio": 7000,
+    "stock": 1,
+    "imagen": "fotos/0033-rosario-fino-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "16",
+    "nombre": "Aros Colgantes Hello Kitty Plata Ley 925 - Avance 2027",
+    "categoria": "aros de plata",
+    "detalle": "13x19mm · 3,71 · Aros Colgantes Hello Kitty Esmaltados en Plata Fina Ley 925 Añade un toque divertido, femenino y en tendencia a tu colección de joyas. Estos hermosos aros colgantes con gancho marinero están confeccionad",
+    "precio": 15000,
+    "stock": 1,
+    "imagen": "fotos/0016-aros-colgantes-hello-kitty-plata-ley-925-avance-2027.webp"
+  },
+  {
     "id": "24",
     "nombre": "Cadena Bismark Plata Ley 925 - Avance 2027",
     "categoria": "cadenas",
@@ -7,6 +34,15 @@
     "precio": 19800,
     "stock": 1,
     "imagen": "fotos/0024-cadena-bismark-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "25",
+    "nombre": "Cadena Cartier 4mm Plata Ley 925 - Avance 2027",
+    "categoria": "cadenas",
+    "detalle": "60cm · 4mm · 10,68 · Cadena Tejido Cartier 1x1 en Plata Fina Ley 925 (60 cm - 4 mm) Un clásico indiscutible del diseño en joyería que destaca por su patrón alternado 1x1: cada eslabón alargado se combina rítmicamente con",
+    "precio": 18000,
+    "stock": 1,
+    "imagen": "fotos/0025-cadena-cartier-4mm-plata-ley-925-avance-2027.webp"
   },
   {
     "id": "26",
