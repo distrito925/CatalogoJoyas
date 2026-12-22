@@ -25,5 +25,14 @@
     "precio": 0,
     "stock": 1,
     "imagen": "fotos/0008-pulsera.webp"
+  },
+  {
+    "id": "28",
+    "nombre": "Cadena Turbillón Plata Ley 925 - Avance 2027",
+    "categoria": "cadenas",
+    "detalle": "Cadena Tejido Turbillón en Plata Fina Ley 925 (61 cm) Impacta con la sofisticación y el brillo geométrico del tejido Turbillón. Su complejo entrelazado en espiral con faceteado continuo capta y refleja la luz desde cualq",
+    "precio": 59492,
+    "stock": 1,
+    "imagen": "fotos/0028-cadena-turbill-n-plata-ley-925-avance-2027.webp"
   }
 ]
