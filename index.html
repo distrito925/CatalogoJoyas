@@ -155,12 +155,27 @@
     .product-card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--bg-card-hover); }
 
     .card-img-wrap { position: relative; width: 100%; aspect-ratio: 1 / 1; background: #000; overflow: hidden; cursor: pointer; }
-    .card-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .card-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.28s ease, transform 0.35s ease;
+    }
+    .card-img.secondary { opacity: 0; }
+    .product-card.has-second:hover .card-img.secondary,
+    .product-card.has-second.peek-second .card-img.secondary { opacity: 1; }
+    .product-card.has-second:hover .card-img.primary,
+    .product-card.has-second.peek-second .card-img.primary { opacity: 0; }
+    .product-card:hover .card-img { transform: scale(1.03); }
 
     .badge-cat {
       position: absolute;
       top: 0.65rem;
       left: 0.65rem;
+      z-index: 2;
       background: rgba(9, 9, 11, 0.82);
       border: 1px solid var(--border-subtle);
       color: var(--silver);
@@ -170,6 +185,20 @@
       letter-spacing: 0.06em;
       padding: 0.25rem 0.55rem;
       border-radius: 6px;
+    }
+
+    .badge-count {
+      position: absolute;
+      bottom: 0.65rem;
+      right: 0.65rem;
+      z-index: 2;
+      background: rgba(9, 9, 11, 0.84);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 0.69rem;
+      font-weight: 600;
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
     }
 
     .card-body { padding: 0.9rem; display: flex; flex-direction: column; flex: 1; gap: 0.45rem; }
@@ -210,7 +239,7 @@
       grid-column: 1 / -1;
     }
 
-    /* Modal Detalle */
+    /* Modal Detalle + Carrusel */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -230,11 +259,11 @@
       border: 1px solid var(--border-strong);
       border-radius: var(--radius-lg);
       width: 100%;
-      max-width: 820px;
+      max-width: 860px;
       max-height: 92vh;
       overflow-y: auto;
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1.05fr 0.95fr;
       position: relative;
     }
 
@@ -244,7 +273,7 @@
       position: absolute;
       top: 0.85rem;
       right: 0.85rem;
-      z-index: 10;
+      z-index: 15;
       background: rgba(9, 9, 11, 0.85);
       border: 1px solid var(--border-strong);
       color: var(--text-primary);
@@ -255,8 +284,88 @@
       cursor: pointer;
     }
 
-    .modal-img-wrap { background: #000; aspect-ratio: 1 / 1; }
-    .modal-img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery-col {
+      background: #000;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    @media (max-width: 720px) {
+      .gallery-col { border-right: none; border-bottom: 1px solid var(--border-subtle); }
+    }
+
+    .modal-img-wrap {
+      position: relative;
+      background: #000;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      touch-action: pan-y;
+    }
+
+    .modal-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: rgba(9, 9, 11, 0.84);
+      color: var(--text-primary);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .carousel-btn.visible { display: flex; }
+    .carousel-btn.prev { left: 0.7rem; }
+    .carousel-btn.next { right: 0.7rem; }
+
+    .carousel-counter {
+      position: absolute;
+      bottom: 0.7rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(9, 9, 11, 0.84);
+      border: 1px solid var(--border-subtle);
+      color: var(--silver);
+      font-size: 0.76rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .thumbs-strip {
+      display: flex;
+      gap: 0.45rem;
+      padding: 0.65rem;
+      overflow-x: auto;
+      background: var(--bg-main);
+    }
+
+    .thumbs-strip:empty { display: none; }
+
+    .thumb-btn {
+      width: 56px;
+      height: 56px;
+      flex: 0 0 56px;
+      padding: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      background: #000;
+      cursor: pointer;
+      opacity: 0.65;
+    }
+
+    .thumb-btn.active { border-color: var(--silver); opacity: 1; }
+    .thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
     .modal-info { padding: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
     .modal-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; line-height: 1.2; }
     .modal-price { font-size: 1.4rem; font-weight: 700; color: var(--silver); }
@@ -420,12 +529,18 @@
     <div id="productsGrid" class="products-grid" aria-live="polite"></div>
   </main>
 
-  <!-- Modal Detalle -->
+  <!-- Modal Detalle + Carrusel -->
   <div id="productModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-card">
       <button id="modalClose" type="button" class="modal-close" aria-label="Cerrar detalle">&times;</button>
-      <div class="modal-img-wrap">
-        <img id="modalImg" class="modal-img" src="" alt="" />
+      <div class="gallery-col">
+        <div id="carouselStage" class="modal-img-wrap">
+          <img id="modalImg" class="modal-img" src="" alt="" />
+          <button id="carouselPrev" type="button" class="carousel-btn prev" aria-label="Foto anterior">&#8249;</button>
+          <button id="carouselNext" type="button" class="carousel-btn next" aria-label="Foto siguiente">&#8250;</button>
+          <span id="carouselCounter" class="carousel-counter">1 / 1</span>
+        </div>
+        <div id="thumbsStrip" class="thumbs-strip" aria-label="Miniaturas del producto"></div>
       </div>
       <div class="modal-info">
         <span id="modalCat" style="font-size:0.72rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.1em;"></span>
@@ -473,6 +588,9 @@
     let allProducts = [];
     let selectedCategory = "Todas";
     let activeModalProduct = null;
+    let modalImages = [];
+    let modalImgIndex = 0;
+    let touchStartX = 0;
     let cart = loadCart();
 
     const gridEl = document.getElementById("productsGrid");
@@ -486,6 +604,13 @@
     const productModal = document.getElementById("productModal");
     const cartDrawerBackdrop = document.getElementById("cartDrawerBackdrop");
     const toastEl = document.getElementById("toast");
+
+    const modalImgEl = document.getElementById("modalImg");
+    const carouselPrev = document.getElementById("carouselPrev");
+    const carouselNext = document.getElementById("carouselNext");
+    const carouselCounter = document.getElementById("carouselCounter");
+    const thumbsStrip = document.getElementById("thumbsStrip");
+    const carouselStage = document.getElementById("carouselStage");
 
     function showToast(msg) {
       toastEl.textContent = msg;
@@ -522,11 +647,28 @@
       return new Intl.NumberFormat("es-CL", { style: "currency", currency: "CLP", maximumFractionDigits: 0 }).format(num);
     }
 
+    function getImages(item) {
+      const raw = [];
+      if (Array.isArray(item.imagenes)) raw.push(...item.imagenes);
+      if (Array.isArray(item.fotos)) raw.push(...item.fotos);
+      if (Array.isArray(item.images)) raw.push(...item.images);
+      if (item.imagen) raw.unshift(item.imagen);
+      if (item.image) raw.push(item.image);
+
+      const clean = raw
+        .map((u) => {
+          if (typeof u === "string") return u.trim();
+          if (u && typeof u === "object") return (u.url || u.src || "").trim();
+          return "";
+        })
+        .filter(Boolean);
+
+      return [...new Set(clean)];
+    }
+
     function getImageUrl(item) {
-      if (item.imagen) return item.imagen;
-      if (Array.isArray(item.imagenes) && item.imagenes.length > 0) return item.imagenes[0];
-      if (item.image) return item.image;
-      return "";
+      const imgs = getImages(item);
+      return imgs[0] || "";
     }
 
     function getDescription(item) {
@@ -670,19 +812,23 @@
 
       gridEl.innerHTML = "";
       filtered.forEach((item) => {
+        const imgs = getImages(item);
+        const hasSecond = imgs.length > 1;
         const card = document.createElement("article");
-        card.className = "product-card";
-        const imgSrc = getImageUrl(item);
+        card.className = "product-card" + (hasSecond ? " has-second" : "");
         const cat = (item.categoria || item.category || "Plata 925").trim();
         const price = getPriceNum(item);
+        const title = item.nombre || item.name || "Sin título";
 
         card.innerHTML = `
           <div class="card-img-wrap">
-            ${imgSrc ? `<img class="card-img" src="${imgSrc}" alt="${item.nombre || "Joya en plata 925"}" loading="lazy" />` : ""}
+            ${imgs[0] ? `<img class="card-img primary" src="${imgs[0]}" alt="${title}" loading="lazy" />` : ""}
+            ${hasSecond ? `<img class="card-img secondary" src="${imgs[1]}" alt="${title} vista alternativa" loading="lazy" />` : ""}
             <span class="badge-cat">${cat}</span>
+            ${hasSecond ? `<span class="badge-count">${imgs.length} fotos</span>` : ""}
           </div>
           <div class="card-body">
-            <h3 class="card-title">${item.nombre || item.name || "Sin título"}</h3>
+            <h3 class="card-title">${title}</h3>
             <p class="card-desc">${getDescription(item)}</p>
             <div class="card-footer">
               <div class="card-price-row">
@@ -694,6 +840,17 @@
           </div>
         `;
 
+        if (hasSecond) {
+          let touchTimer = null;
+          card.addEventListener("pointerenter", () => card.classList.add("peek-second"));
+          card.addEventListener("pointerleave", () => card.classList.remove("peek-second"));
+          card.addEventListener("touchstart", () => {
+            card.classList.add("peek-second");
+            clearTimeout(touchTimer);
+            touchTimer = setTimeout(() => card.classList.remove("peek-second"), 1400);
+          }, { passive: true });
+        }
+
         card.querySelector(".card-img-wrap").addEventListener("click", () => openModal(item));
         card.querySelector(".card-title").addEventListener("click", () => openModal(item));
         card.querySelector(".detail-btn").addEventListener("click", () => openModal(item));
@@ -702,12 +859,48 @@
       });
     }
 
+    function syncCarousel() {
+      const total = modalImages.length || 1;
+      modalImgEl.src = modalImages[modalImgIndex] || "";
+      carouselCounter.textContent = `${Math.min(modalImgIndex + 1, total)} / ${total}`;
+
+      const showArrows = modalImages.length > 1;
+      carouselPrev.classList.toggle("visible", showArrows);
+      carouselNext.classList.toggle("visible", showArrows);
+      carouselCounter.style.display = showArrows ? "block" : "none";
+
+      thumbsStrip.innerHTML = "";
+      if (showArrows) {
+        modalImages.forEach((src, i) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "thumb-btn" + (i === modalImgIndex ? " active" : "");
+          btn.setAttribute("aria-label", `Ver foto ${i + 1}`);
+          btn.innerHTML = `<img src="${src}" alt="Miniatura ${i + 1}" />`;
+          btn.addEventListener("click", () => {
+            modalImgIndex = i;
+            syncCarousel();
+          });
+          thumbsStrip.appendChild(btn);
+        });
+      }
+    }
+
+    function stepCarousel(delta) {
+      if (modalImages.length <= 1) return;
+      modalImgIndex = (modalImgIndex + delta + modalImages.length) % modalImages.length;
+      syncCarousel();
+    }
+
     function openModal(item) {
       activeModalProduct = item;
-      document.getElementById("modalImg").src = getImageUrl(item);
-      document.getElementById("modalImg").alt = item.nombre || "Joya en plata 925";
+      modalImages = getImages(item);
+      modalImgIndex = 0;
+
+      const title = item.nombre || item.name || "Sin título";
+      modalImgEl.alt = title;
       document.getElementById("modalCat").textContent = (item.categoria || item.category || "Plata Ley 925").trim();
-      document.getElementById("modalTitle").textContent = item.nombre || item.name || "Sin título";
+      document.getElementById("modalTitle").textContent = title;
       document.getElementById("modalPrice").textContent = formatCLP(getPriceNum(item));
       document.getElementById("modalDesc").textContent = getDescription(item);
 
@@ -717,6 +910,7 @@
       if (item.talla) meta.innerHTML += `<span class="meta-pill">Talla: ${item.talla}</span>`;
       if (item.medidas) meta.innerHTML += `<span class="meta-pill">Medidas: ${item.medidas}</span>`;
 
+      syncCarousel();
       productModal.classList.add("open");
       document.getElementById("modalClose").focus();
     }
@@ -725,6 +919,18 @@
       productModal.classList.remove("open");
       activeModalProduct = null;
     }
+
+    carouselPrev.addEventListener("click", () => stepCarousel(-1));
+    carouselNext.addEventListener("click", () => stepCarousel(1));
+
+    carouselStage.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+
+    carouselStage.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) stepCarousel(dx < 0 ? 1 : -1);
+    }, { passive: true });
 
     document.getElementById("modalClose").addEventListener("click", closeModal);
     document.getElementById("modalAddCart").addEventListener("click", () => {
@@ -738,10 +944,13 @@
     document.getElementById("clearCartBtn").addEventListener("click", () => { cart = []; saveCart(); });
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        closeModal();
-        cartDrawerBackdrop.classList.remove("open");
+      if (productModal.classList.contains("open")) {
+        if (e.key === "ArrowLeft") { e.preventDefault(); stepCarousel(-1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); stepCarousel(1); }
+        if (e.key === "Escape") closeModal();
+        return;
       }
+      if (e.key === "Escape") cartDrawerBackdrop.classList.remove("open");
     });
 
     searchInput.addEventListener("input", renderProducts);
