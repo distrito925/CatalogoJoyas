@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Distrito 925 | Catálogo de Joyería en Plata Ley 925</title>
-  <meta name="description" content="Catálogo exclusivo de joyería en Plata Ley 925. Anillos, cadenas, pulseras y colgantes con entrega rápida en Santiago." />
+  <meta name="description" content="Catálogo exclusivo de joyería en Plata Ley 925. Arma tu carrito y pide por WhatsApp." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -20,18 +20,13 @@
       --text-secondary: #a1a1aa;
       --text-muted: #71717a;
       --silver: #e4e4e7;
-      --accent: #f4f4f5;
       --accent-whatsapp: #25d366;
       --radius-md: 12px;
       --radius-lg: 18px;
       --max-w: 1200px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -41,13 +36,12 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Accesibilidad: foco visible para teclado */
     :focus-visible {
       outline: 2px solid var(--silver);
       outline-offset: 2px;
     }
 
-    /* Header / Navbar */
+    /* Header */
     .navbar {
       position: sticky;
       top: 0;
@@ -67,85 +61,47 @@
       gap: 1rem;
     }
 
-    .brand {
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      color: var(--text-primary);
-    }
+    .brand { display: flex; flex-direction: column; text-decoration: none; color: var(--text-primary); }
+    .brand-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 600; letter-spacing: 0.04em; }
+    .brand-sub { font-size: 0.72rem; color: var(--text-secondary); letter-spacing: 0.12em; text-transform: uppercase; }
 
-    .brand-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.4rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
+    .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
 
-    .brand-sub {
-      font-size: 0.72rem;
-      color: var(--text-secondary);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .nav-cta {
+    .cart-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.5rem;
       background: var(--text-primary);
       color: #09090b;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.85rem;
-      padding: 0.55rem 1rem;
+      border: none;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 0.58rem 1rem;
       border-radius: 999px;
-      transition: opacity 0.2s ease;
+      cursor: pointer;
     }
 
-    .nav-cta:hover {
-      opacity: 0.9;
-    }
-
-    /* Hero Section */
-    .hero {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 2.5rem 1.25rem 1.75rem;
-      text-align: center;
-    }
-
-    .hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.9rem, 4vw, 2.8rem);
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      margin-bottom: 0.65rem;
-      color: var(--silver);
-    }
-
-    .hero p {
-      color: var(--text-secondary);
-      font-size: clamp(0.95rem, 2vw, 1.05rem);
-      max-width: 580px;
-      margin: 0 auto;
-    }
-
-    /* Barra de Filtros y Búsqueda */
-    .controls {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 1.25rem 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .search-row {
-      display: flex;
-      gap: 0.75rem;
-      flex-wrap: wrap;
+    .cart-badge {
+      background: #09090b;
+      color: var(--text-primary);
+      font-size: 0.75rem;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 0.35rem;
+      border-radius: 999px;
+      display: inline-flex;
       align-items: center;
+      justify-content: center;
     }
+
+    /* Hero */
+    .hero { max-width: var(--max-w); margin: 0 auto; padding: 2.5rem 1.25rem 1.75rem; text-align: center; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 4vw, 2.8rem); font-weight: 600; color: var(--silver); margin-bottom: 0.65rem; }
+    .hero p { color: var(--text-secondary); font-size: clamp(0.95rem, 2vw, 1.05rem); max-width: 580px; margin: 0 auto; }
+
+    /* Controles */
+    .controls { max-width: var(--max-w); margin: 0 auto; padding: 0 1.25rem 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+    .search-row { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
 
     .search-input {
       flex: 1;
@@ -156,35 +112,13 @@
       padding: 0.75rem 1rem;
       border-radius: var(--radius-md);
       font-size: 0.95rem;
-      transition: border-color 0.2s ease;
     }
 
-    .search-input::placeholder {
-      color: var(--text-muted);
-    }
+    .search-input:focus { border-color: var(--silver); outline: none; }
+    .results-count { font-size: 0.85rem; color: var(--text-secondary); white-space: nowrap; }
 
-    .search-input:focus {
-      border-color: var(--silver);
-      outline: none;
-    }
-
-    .results-count {
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-      white-space: nowrap;
-    }
-
-    .categories-bar {
-      display: flex;
-      gap: 0.5rem;
-      overflow-x: auto;
-      padding-bottom: 0.35rem;
-      scrollbar-width: none;
-    }
-
-    .categories-bar::-webkit-scrollbar {
-      display: none;
-    }
+    .categories-bar { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.35rem; scrollbar-width: none; }
+    .categories-bar::-webkit-scrollbar { display: none; }
 
     .cat-btn {
       background: var(--bg-card);
@@ -196,42 +130,18 @@
       font-weight: 500;
       cursor: pointer;
       white-space: nowrap;
-      transition: all 0.2s ease;
     }
 
-    .cat-btn:hover {
-      border-color: var(--border-strong);
-      color: var(--text-primary);
-    }
+    .cat-btn.active { background: var(--silver); color: #09090b; border-color: var(--silver); font-weight: 600; }
 
-    .cat-btn.active {
-      background: var(--silver);
-      color: #09090b;
-      border-color: var(--silver);
-      font-weight: 600;
-    }
-
-    /* Grid de Productos */
-    .catalog-container {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 1.25rem 4rem;
-    }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 1.25rem;
-    }
+    /* Grid */
+    .catalog-container { max-width: var(--max-w); margin: 0 auto; padding: 0 1.25rem 4rem; }
+    .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.25rem; }
 
     @media (max-width: 540px) {
-      .products-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.75rem;
-      }
+      .products-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
     }
 
-    /* Tarjeta de Producto */
     .product-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
@@ -239,42 +149,19 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      cursor: pointer;
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .product-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-      background: var(--bg-card-hover);
-    }
+    .product-card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--bg-card-hover); }
 
-    .card-img-wrap {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      background: #000;
-      overflow: hidden;
-    }
-
-    .card-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.35s ease;
-    }
-
-    .product-card:hover .card-img {
-      transform: scale(1.04);
-    }
+    .card-img-wrap { position: relative; width: 100%; aspect-ratio: 1 / 1; background: #000; overflow: hidden; cursor: pointer; }
+    .card-img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .badge-cat {
       position: absolute;
       top: 0.65rem;
       left: 0.65rem;
-      background: rgba(9, 9, 11, 0.8);
-      backdrop-filter: blur(6px);
+      background: rgba(9, 9, 11, 0.82);
       border: 1px solid var(--border-subtle);
       color: var(--silver);
       font-size: 0.68rem;
@@ -285,61 +172,34 @@
       border-radius: 6px;
     }
 
-    .card-body {
-      padding: 0.95rem;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      gap: 0.4rem;
-    }
+    .card-body { padding: 0.9rem; display: flex; flex-direction: column; flex: 1; gap: 0.45rem; }
+    .card-title { font-size: 0.95rem; font-weight: 600; line-height: 1.3; cursor: pointer; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .card-desc { font-size: 0.8rem; color: var(--text-secondary); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; flex: 1; }
 
-    .card-title {
-      font-size: 0.95rem;
+    .card-footer { margin-top: 0.4rem; display: flex; flex-direction: column; gap: 0.55rem; }
+    .card-price-row { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem; }
+    .card-price { font-size: 1.06rem; font-weight: 700; color: var(--silver); }
+
+    .btn-secondary, .btn-primary {
+      border-radius: var(--radius-md);
+      font-size: 0.84rem;
       font-weight: 600;
+      padding: 0.55rem 0.75rem;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.06);
       color: var(--text-primary);
-      line-height: 1.3;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
     }
 
-    .card-desc {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      line-height: 1.4;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      flex: 1;
+    .btn-primary {
+      background: var(--silver);
+      color: #09090b;
+      border-color: var(--silver);
+      width: 100%;
     }
 
-    .card-footer {
-      margin-top: 0.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-    }
+    .btn-primary:hover { filter: brightness(0.95); }
 
-    .card-price {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--silver);
-    }
-
-    .card-action {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.08);
-      padding: 0.35rem 0.65rem;
-      border-radius: 8px;
-      border: 1px solid var(--border-subtle);
-    }
-
-    /* Estado vacío / cargando */
     .state-box {
       text-align: center;
       padding: 3rem 1.5rem;
@@ -347,9 +207,10 @@
       border: 1px dashed var(--border-subtle);
       border-radius: var(--radius-lg);
       background: var(--bg-card);
+      grid-column: 1 / -1;
     }
 
-    /* Modal de Detalle */
+    /* Modal Detalle */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -362,9 +223,7 @@
       padding: 1rem;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal-card {
       background: var(--bg-card);
@@ -379,11 +238,7 @@
       position: relative;
     }
 
-    @media (max-width: 720px) {
-      .modal-card {
-        grid-template-columns: 1fr;
-      }
-    }
+    @media (max-width: 720px) { .modal-card { grid-template-columns: 1fr; } }
 
     .modal-close {
       position: absolute;
@@ -398,149 +253,169 @@
       border-radius: 50%;
       font-size: 1.15rem;
       cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
-    .modal-img-wrap {
-      background: #000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      aspect-ratio: 1 / 1;
+    .modal-img-wrap { background: #000; aspect-ratio: 1 / 1; }
+    .modal-img { width: 100%; height: 100%; object-fit: cover; }
+    .modal-info { padding: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+    .modal-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; line-height: 1.2; }
+    .modal-price { font-size: 1.4rem; font-weight: 700; color: var(--silver); }
+    .modal-desc { font-size: 0.92rem; color: var(--text-secondary); white-space: pre-line; flex: 1; }
+    .modal-meta { display: flex; flex-wrap: wrap; gap: 0.45rem; font-size: 0.8rem; color: var(--text-secondary); }
+    .meta-pill { background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-subtle); padding: 0.3rem 0.65rem; border-radius: 8px; }
+
+    /* Drawer Carrito */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      justify-content: flex-end;
     }
 
-    .modal-img {
+    .drawer-backdrop.open { display: flex; }
+
+    .drawer {
       width: 100%;
+      max-width: 420px;
       height: 100%;
-      object-fit: cover;
+      background: var(--bg-card);
+      border-left: 1px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
     }
 
-    .modal-info {
-      padding: 1.5rem;
+    .drawer-header {
+      padding: 1.15rem 1.25rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1rem 1.25rem;
       display: flex;
       flex-direction: column;
       gap: 0.85rem;
     }
 
-    .modal-cat {
-      font-size: 0.72rem;
-      color: var(--text-secondary);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
-
-    .modal-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.55rem;
-      font-weight: 600;
-      line-height: 1.2;
-      color: var(--text-primary);
-    }
-
-    .modal-price {
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: var(--silver);
-    }
-
-    .modal-desc {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      line-height: 1.6;
-      white-space: pre-line;
-      flex: 1;
-    }
-
-    .modal-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-    }
-
-    .meta-pill {
-      background: rgba(255, 255, 255, 0.05);
+    .cart-item {
+      display: grid;
+      grid-template-columns: 64px 1fr auto;
+      gap: 0.75rem;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border-subtle);
-      padding: 0.3rem 0.65rem;
-      border-radius: 8px;
+      border-radius: var(--radius-md);
+      padding: 0.65rem;
     }
+
+    .cart-item img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; background: #000; }
+    .cart-item-title { font-size: 0.88rem; font-weight: 600; }
+    .cart-item-sub { font-size: 0.8rem; color: var(--text-secondary); }
+
+    .qty-controls { display: flex; align-items: center; gap: 0.35rem; margin-top: 0.35rem; }
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-main);
+      color: var(--text-primary);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .remove-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      cursor: pointer;
+      font-size: 0.85rem;
+      padding: 0.25rem;
+    }
+
+    .drawer-footer {
+      padding: 1.15rem 1.25rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .total-row { display: flex; justify-content: space-between; font-size: 1.05rem; font-weight: 700; }
 
     .btn-whatsapp {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
       width: 100%;
       background: var(--accent-whatsapp);
       color: #052e16;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       text-decoration: none;
-      padding: 0.85rem 1.25rem;
+      padding: 0.82rem 1rem;
       border-radius: var(--radius-md);
-      margin-top: 0.5rem;
-      transition: filter 0.2s ease;
+      border: none;
+      cursor: pointer;
     }
 
-    .btn-whatsapp:hover {
-      filter: brightness(1.06);
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--silver);
+      color: #09090b;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.6rem 1.1rem;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 90;
     }
 
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border-subtle);
-      padding: 2rem 1.25rem;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.82rem;
-    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    footer a {
-      color: var(--silver);
-      text-decoration: none;
-    }
+    footer { border-top: 1px solid var(--border-subtle); padding: 2rem 1.25rem; text-align: center; color: var(--text-muted); font-size: 0.82rem; }
   </style>
 </head>
 <body>
 
-  <!-- Navbar -->
   <header class="navbar">
     <div class="nav-container">
       <a href="#" class="brand" aria-label="Inicio Distrito 925">
         <span class="brand-title">DISTRITO 925</span>
         <span class="brand-sub">Plata Ley 925 · Catálogo</span>
       </a>
-      <a id="headerWhatsapp" href="#catalogo" class="nav-cta" target="_blank" rel="noopener noreferrer">
-        Consultar por WhatsApp
-      </a>
+      <div class="nav-actions">
+        <button id="openCartBtn" type="button" class="cart-btn" aria-label="Abrir carrito de compras">
+          Carrito <span id="cartBadge" class="cart-badge">0</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Hero -->
   <section class="hero">
     <h1>Joyería en Plata Ley 925</h1>
-    <p>Piezas seleccionadas con terminación de alto estándar y disponibilidad inmediata. Elige tu modelo y resérvalo directo por WhatsApp.</p>
+    <p>Agrega las piezas que te gusten al carrito y envía tu pedido listo por WhatsApp.</p>
   </section>
 
-  <!-- Controles -->
   <section class="controls" aria-label="Filtros y búsqueda">
     <div class="search-row">
-      <input
-        id="searchInput"
-        type="search"
-        class="search-input"
-        placeholder="Buscar por nombre, tipo de joya o detalle..."
-        aria-label="Buscar joyas"
-      />
+      <input id="searchInput" type="search" class="search-input" placeholder="Buscar por nombre, categoría o detalle..." aria-label="Buscar joyas" />
       <span id="resultsCount" class="results-count" aria-live="polite">Cargando...</span>
     </div>
     <div id="categoriesBar" class="categories-bar" role="tablist" aria-label="Categorías de joyas"></div>
   </section>
 
-  <!-- Catálogo -->
   <main id="catalogo" class="catalog-container">
     <div id="productsGrid" class="products-grid" aria-live="polite"></div>
   </main>
@@ -548,57 +423,103 @@
   <!-- Modal Detalle -->
   <div id="productModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-card">
-      <button id="modalClose" class="modal-close" aria-label="Cerrar detalle">&times;</button>
+      <button id="modalClose" type="button" class="modal-close" aria-label="Cerrar detalle">&times;</button>
       <div class="modal-img-wrap">
         <img id="modalImg" class="modal-img" src="" alt="" />
       </div>
       <div class="modal-info">
-        <span id="modalCat" class="modal-cat"></span>
+        <span id="modalCat" style="font-size:0.72rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.1em;"></span>
         <h2 id="modalTitle" class="modal-title"></h2>
         <div id="modalPrice" class="modal-price"></div>
         <div id="modalMeta" class="modal-meta"></div>
         <p id="modalDesc" class="modal-desc"></p>
-        <a id="modalWhatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
-          Pedir esta pieza por WhatsApp
-        </a>
+        <button id="modalAddCart" type="button" class="btn-primary">Agregar al carrito</button>
       </div>
     </div>
   </div>
 
-  <!-- Footer -->
+  <!-- Drawer Carrito -->
+  <div id="cartDrawerBackdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <aside class="drawer">
+      <div class="drawer-header">
+        <h2 id="drawerTitle" style="font-size:1.05rem;">Tu carrito</h2>
+        <button id="closeCartBtn" type="button" class="btn-secondary">Cerrar</button>
+      </div>
+      <div id="cartItems" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <div class="total-row">
+          <span>Total estimado</span>
+          <span id="cartTotal">$0</span>
+        </div>
+        <a id="cartWhatsappBtn" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+          Enviar pedido por WhatsApp
+        </a>
+        <button id="clearCartBtn" type="button" class="btn-secondary">Vaciar carrito</button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
   <footer>
     <p><strong>Distrito 925</strong> · Plata Ley 925 · Santiago, Chile</p>
-    <p style="margin-top:0.35rem;">Los precios y disponibilidad se actualizan en tiempo real.</p>
   </footer>
 
   <script src="./config.js"></script>
   <script>
-    const DEFAULT_WHATSAPP = window.CATALOG_CONFIG?.whatsapp || "56900000000";
-    const PRODUCTS_URL = "./productos.json";
+    const WHATSAPP_PHONE = (window.CATALOG_CONFIG?.whatsapp || "56900000000").replace(/\D/g, "");
+    const CART_KEY = "d925_catalogo_elena_cart_v1";
 
     let allProducts = [];
     let selectedCategory = "Todas";
+    let activeModalProduct = null;
+    let cart = loadCart();
 
     const gridEl = document.getElementById("productsGrid");
     const categoriesBar = document.getElementById("categoriesBar");
     const searchInput = document.getElementById("searchInput");
     const resultsCount = document.getElementById("resultsCount");
-    const modal = document.getElementById("productModal");
-    const modalClose = document.getElementById("modalClose");
-    const headerWhatsapp = document.getElementById("headerWhatsapp");
+    const cartBadge = document.getElementById("cartBadge");
+    const cartItemsEl = document.getElementById("cartItems");
+    const cartTotalEl = document.getElementById("cartTotal");
+    const cartWhatsappBtn = document.getElementById("cartWhatsappBtn");
+    const productModal = document.getElementById("productModal");
+    const cartDrawerBackdrop = document.getElementById("cartDrawerBackdrop");
+    const toastEl = document.getElementById("toast");
 
-    if (DEFAULT_WHATSAPP && DEFAULT_WHATSAPP !== "56900000000") {
-      headerWhatsapp.href = `https://wa.me/${DEFAULT_WHATSAPP.replace(/\D/g, "")}?text=${encodeURIComponent("Hola, quiero consultar por el catálogo de Distrito 925.")}`;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toastEl.classList.remove("show"), 1800);
     }
 
-    function formatCLP(value) {
-      const num = Number(value || 0);
-      if (!Number.isFinite(num) || num <= 0) return "Consultar precio";
-      return new Intl.NumberFormat("es-CL", {
-        style: "currency",
-        currency: "CLP",
-        maximumFractionDigits: 0
-      }).format(num);
+    function loadCart() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+        return Array.isArray(parsed) ? parsed : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveCart() {
+      localStorage.setItem(CART_KEY, JSON.stringify(cart));
+      renderCart();
+    }
+
+    function getProductId(item, idx = 0) {
+      return String(item.id ?? item.sku ?? item.nombre ?? idx);
+    }
+
+    function getPriceNum(item) {
+      const val = Number(item.precio_vecino ?? item.precio ?? item.price ?? 0);
+      return Number.isFinite(val) && val > 0 ? val : 0;
+    }
+
+    function formatCLP(num) {
+      if (!num || num <= 0) return "Consultar";
+      return new Intl.NumberFormat("es-CL", { style: "currency", currency: "CLP", maximumFractionDigits: 0 }).format(num);
     }
 
     function getImageUrl(item) {
@@ -609,20 +530,106 @@
     }
 
     function getDescription(item) {
-      return (
-        item.descripcion_vecinos ||
-        item.descripcion ||
-        item.description ||
-        "Pieza en Plata Ley 925 disponible para entrega coordinada."
-      );
+      return item.descripcion_vecinos || item.descripcion || item.description || "Pieza en Plata Ley 925.";
     }
 
-    function buildWhatsappUrl(item) {
-      const cleanPhone = (DEFAULT_WHATSAPP || "").replace(/\D/g, "");
-      const name = item.nombre || item.name || "esta joya";
-      const price = formatCLP(item.precio_vecino ?? item.precio ?? item.price);
-      const msg = `Hola! Me interesa *${name}* (${price}) del catálogo Distrito 925. ¿Está disponible?`;
-      return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(msg)}`;
+    function addToCart(item) {
+      const id = getProductId(item);
+      const maxStock = Number(item.stock ?? item.stock_vecinos ?? 99);
+      const existing = cart.find((c) => c.id === id);
+
+      if (existing) {
+        if (maxStock > 0 && existing.qty >= maxStock) {
+          showToast("Alcanzaste el stock disponible");
+          return;
+        }
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id,
+          nombre: item.nombre || item.name || "Joya Plata 925",
+          precio: getPriceNum(item),
+          imagen: getImageUrl(item),
+          maxStock: maxStock > 0 ? maxStock : 99,
+          qty: 1
+        });
+      }
+      saveCart();
+      showToast("Agregado al carrito");
+    }
+
+    function changeQty(id, delta) {
+      const idx = cart.findIndex((c) => c.id === id);
+      if (idx === -1) return;
+      const next = cart[idx].qty + delta;
+      if (next <= 0) {
+        cart.splice(idx, 1);
+      } else if (next > cart[idx].maxStock) {
+        showToast("Sin más stock disponible");
+        return;
+      } else {
+        cart[idx].qty = next;
+      }
+      saveCart();
+    }
+
+    function removeItem(id) {
+      cart = cart.filter((c) => c.id !== id);
+      saveCart();
+    }
+
+    function renderCart() {
+      const totalQty = cart.reduce((acc, c) => acc + c.qty, 0);
+      const totalPrice = cart.reduce((acc, c) => acc + c.qty * c.precio, 0);
+      cartBadge.textContent = String(totalQty);
+      cartTotalEl.textContent = formatCLP(totalPrice);
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `<div class="state-box" style="padding:2rem 1rem;">Tu carrito está vacío.</div>`;
+        cartWhatsappBtn.href = "#";
+        cartWhatsappBtn.setAttribute("aria-disabled", "true");
+        return;
+      }
+
+      cartWhatsappBtn.removeAttribute("aria-disabled");
+      cartItemsEl.innerHTML = "";
+
+      cart.forEach((c) => {
+        const row = document.createElement("div");
+        row.className = "cart-item";
+        row.innerHTML = `
+          ${c.imagen ? `<img src="${c.imagen}" alt="${c.nombre}" />` : `<div style="width:64px;height:64px;background:#000;border-radius:8px;"></div>`}
+          <div>
+            <div class="cart-item-title">${c.nombre}</div>
+            <div class="cart-item-sub">${c.precio ? formatCLP(c.precio) : "Consultar"} c/u</div>
+            <div class="qty-controls">
+              <button type="button" class="qty-btn" aria-label="Restar unidad">−</button>
+              <span style="min-width:20px;text-align:center;font-size:0.86rem;">${c.qty}</span>
+              <button type="button" class="qty-btn" aria-label="Sumar unidad">+</button>
+            </div>
+          </div>
+          <button type="button" class="remove-btn" aria-label="Quitar ${c.nombre}">✕</button>
+        `;
+        const [minusBtn, plusBtn] = row.querySelectorAll(".qty-btn");
+        minusBtn.addEventListener("click", () => changeQty(c.id, -1));
+        plusBtn.addEventListener("click", () => changeQty(c.id, 1));
+        row.querySelector(".remove-btn").addEventListener("click", () => removeItem(c.id));
+        cartItemsEl.appendChild(row);
+      });
+
+      const lines = cart.map((c) => {
+        const sub = c.precio ? ` (${formatCLP(c.precio * c.qty)})` : "";
+        return `• ${c.qty}x ${c.nombre}${sub}`;
+      });
+      const msg = [
+        "Hola! Quiero hacer este pedido del catálogo Distrito 925:",
+        ...lines,
+        `Total estimado: ${formatCLP(totalPrice)}`
+      ].join("\n");
+
+      cartWhatsappBtn.href = WHATSAPP_PHONE
+        ? `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`
+        : `https://wa.me/?text=${encodeURIComponent(msg)}`;
     }
 
     function renderCategories(products) {
@@ -631,15 +638,12 @@
         const c = (p.categoria || p.category || "").trim();
         if (c) cats.add(c);
       });
-
       categoriesBar.innerHTML = "";
       cats.forEach((cat) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "cat-btn" + (cat === selectedCategory ? " active" : "");
         btn.textContent = cat;
-        btn.setAttribute("role", "tab");
-        btn.setAttribute("aria-selected", cat === selectedCategory ? "true" : "false");
         btn.addEventListener("click", () => {
           selectedCategory = cat;
           renderCategories(allProducts);
@@ -655,14 +659,12 @@
         const cat = (p.categoria || p.category || "").trim();
         const matchesCat = selectedCategory === "Todas" || cat.toLowerCase() === selectedCategory.toLowerCase();
         const text = `${p.nombre || ""} ${p.descripcion_vecinos || ""} ${p.descripcion || ""} ${cat}`.toLowerCase();
-        const matchesSearch = !q || text.includes(q);
-        return matchesCat && matchesSearch;
+        return matchesCat && (!q || text.includes(q));
       });
 
       resultsCount.textContent = `${filtered.length} ${filtered.length === 1 ? "pieza" : "piezas"}`;
-
       if (filtered.length === 0) {
-        gridEl.innerHTML = `<div class="state-box" style="grid-column: 1 / -1;">No encontramos joyas con ese filtro. Prueba limpiando la búsqueda o eligiendo otra categoría.</div>`;
+        gridEl.innerHTML = `<div class="state-box">No encontramos joyas con ese filtro.</div>`;
         return;
       }
 
@@ -670,14 +672,9 @@
       filtered.forEach((item) => {
         const card = document.createElement("article");
         card.className = "product-card";
-        card.setAttribute("tabindex", "0");
-        card.setAttribute("role", "button");
-        card.setAttribute("aria-label", `Ver detalles de ${item.nombre || "joya"}`);
-
         const imgSrc = getImageUrl(item);
         const cat = (item.categoria || item.category || "Plata 925").trim();
-        const price = formatCLP(item.precio_vecino ?? item.precio ?? item.price);
-        const desc = getDescription(item);
+        const price = getPriceNum(item);
 
         card.innerHTML = `
           <div class="card-img-wrap">
@@ -686,75 +683,81 @@
           </div>
           <div class="card-body">
             <h3 class="card-title">${item.nombre || item.name || "Sin título"}</h3>
-            <p class="card-desc">${desc}</p>
+            <p class="card-desc">${getDescription(item)}</p>
             <div class="card-footer">
-              <span class="card-price">${price}</span>
-              <span class="card-action">Ver</span>
+              <div class="card-price-row">
+                <span class="card-price">${formatCLP(price)}</span>
+                <button type="button" class="btn-secondary detail-btn">Ver</button>
+              </div>
+              <button type="button" class="btn-primary add-btn">Agregar al carrito</button>
             </div>
           </div>
         `;
 
-        card.addEventListener("click", () => openModal(item));
-        card.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            openModal(item);
-          }
-        });
+        card.querySelector(".card-img-wrap").addEventListener("click", () => openModal(item));
+        card.querySelector(".card-title").addEventListener("click", () => openModal(item));
+        card.querySelector(".detail-btn").addEventListener("click", () => openModal(item));
+        card.querySelector(".add-btn").addEventListener("click", () => addToCart(item));
         gridEl.appendChild(card);
       });
     }
 
     function openModal(item) {
+      activeModalProduct = item;
       document.getElementById("modalImg").src = getImageUrl(item);
       document.getElementById("modalImg").alt = item.nombre || "Joya en plata 925";
       document.getElementById("modalCat").textContent = (item.categoria || item.category || "Plata Ley 925").trim();
       document.getElementById("modalTitle").textContent = item.nombre || item.name || "Sin título";
-      document.getElementById("modalPrice").textContent = formatCLP(item.precio_vecino ?? item.precio ?? item.price);
+      document.getElementById("modalPrice").textContent = formatCLP(getPriceNum(item));
       document.getElementById("modalDesc").textContent = getDescription(item);
 
       const meta = document.getElementById("modalMeta");
       meta.innerHTML = "";
-      if (item.stock !== undefined && item.stock !== null && Number(item.stock) > 0) {
-        meta.innerHTML += `<span class="meta-pill">Stock: ${item.stock}</span>`;
-      }
-      if (item.talla) {
-        meta.innerHTML += `<span class="meta-pill">Talla: ${item.talla}</span>`;
-      }
-      if (item.medidas) {
-        meta.innerHTML += `<span class="meta-pill">Medidas: ${item.medidas}</span>`;
-      }
+      if (Number(item.stock) > 0) meta.innerHTML += `<span class="meta-pill">Stock: ${item.stock}</span>`;
+      if (item.talla) meta.innerHTML += `<span class="meta-pill">Talla: ${item.talla}</span>`;
+      if (item.medidas) meta.innerHTML += `<span class="meta-pill">Medidas: ${item.medidas}</span>`;
 
-      document.getElementById("modalWhatsapp").href = buildWhatsappUrl(item);
-      modal.classList.add("open");
-      modalClose.focus();
+      productModal.classList.add("open");
+      document.getElementById("modalClose").focus();
     }
 
     function closeModal() {
-      modal.classList.remove("open");
+      productModal.classList.remove("open");
+      activeModalProduct = null;
     }
 
-    modalClose.addEventListener("click", closeModal);
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) closeModal();
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalAddCart").addEventListener("click", () => {
+      if (activeModalProduct) addToCart(activeModalProduct);
     });
+    productModal.addEventListener("click", (e) => { if (e.target === productModal) closeModal(); });
+
+    document.getElementById("openCartBtn").addEventListener("click", () => cartDrawerBackdrop.classList.add("open"));
+    document.getElementById("closeCartBtn").addEventListener("click", () => cartDrawerBackdrop.classList.remove("open"));
+    cartDrawerBackdrop.addEventListener("click", (e) => { if (e.target === cartDrawerBackdrop) cartDrawerBackdrop.classList.remove("open"); });
+    document.getElementById("clearCartBtn").addEventListener("click", () => { cart = []; saveCart(); });
+
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+      if (e.key === "Escape") {
+        closeModal();
+        cartDrawerBackdrop.classList.remove("open");
+      }
     });
 
     searchInput.addEventListener("input", renderProducts);
 
     async function loadCatalog() {
       try {
-        const res = await fetch(`${PRODUCTS_URL}?t=${Date.now()}`, { cache: "no-store" });
+        const res = await fetch(`./productos.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         allProducts = Array.isArray(data) ? data : (data.productos || data.products || []);
         renderCategories(allProducts);
         renderProducts();
-      } catch (err) {
+        renderCart();
+      } catch {
         resultsCount.textContent = "Error";
-        gridEl.innerHTML = `<div class="state-box" style="grid-column: 1 / -1;">No se pudo cargar el catálogo en este momento. Intenta recargar la página.</div>`;
+        gridEl.innerHTML = `<div class="state-box">No se pudo cargar el catálogo en este momento.</div>`;
       }
     }
 
