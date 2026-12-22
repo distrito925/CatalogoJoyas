@@ -9,6 +9,15 @@
     "imagen": "fotos/0024-cadena-bismark-plata-ley-925-avance-2027.webp"
   },
   {
+    "id": "26",
+    "nombre": "Cadena Rolo Plata Ley 925 - Avance 2027",
+    "categoria": "cadenas",
+    "detalle": "61 cm · 4mm · 17,92 · Cadena Tejido Rolo en Plata Fina Ley 925 (61 cm) Un diseño clásico e infaltable que combina solidez y elegancia atemporal. El tejido Rolo se distingue por sus eslabones circulares perfectamente estr",
+    "precio": 29000,
+    "stock": 1,
+    "imagen": "fotos/0026-cadena-rolo-plata-ley-925-avance-2027.webp"
+  },
+  {
     "id": "28",
     "nombre": "Cadena Turbillón 4mm Plata Ley 925 - Avance 2027",
     "categoria": "cadenas",
@@ -16,5 +25,14 @@
     "precio": 38990,
     "stock": 1,
     "imagen": "fotos/0028-cadena-turbill-n-4mm-plata-ley-925-avance-2027.webp"
+  },
+  {
+    "id": "27",
+    "nombre": "Cadena Turbillón Plata Ley 925 3mm - Avance 2027",
+    "categoria": "cadenas",
+    "detalle": "60cm · 3mm · 13,71 · Cadena Tejido Turbillón en Plata Fina Ley 925 (60 cm - 3 mm) Una pieza que destaca por su brillo geométrico y entrelazado continuo en espiral. El tejido Turbillón con acabado faceteado captura la luz",
+    "precio": 22000,
+    "stock": 1,
+    "imagen": "fotos/0027-cadena-turbill-n-plata-ley-925-3mm-avance-2027.webp"
   }
 ]
