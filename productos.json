@@ -1,5 +1,20 @@
 [
   {
+    "id": "12",
+    "nombre": "Anillo Royal Circón Rubí Plata Ley 925 - Avance 2027",
+    "categoria": "Anillos plata 925",
+    "detalle": "6.5 /17mm · 2,53 · Anillo Halo Circón Rubí en Plata Fina Ley 925 (Talla 6.5 / 17 mm) Sofisticación clásica y luminosidad impecable. Este anillo confeccionado íntegramente en plata fina ley 925 pulida destaca por su piedr",
+    "precio": 9000,
+    "stock": 1,
+    "imagen": "fotos/0012-anillo-royal-circ-n-rub-plata-ley-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0012-anillo-royal-circ-n-rub-plata-ley-925-avance-2027.webp"
+    ],
+    "fotos": [
+      "fotos/0012-anillo-royal-circ-n-rub-plata-ley-925-avance-2027.webp"
+    ]
+  },
+  {
     "id": "15",
     "nombre": "Aros Argolla Entorchada con Dije Kuromi Esmaltado · Avance 2027",
     "categoria": "Aros",
