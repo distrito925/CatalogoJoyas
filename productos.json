@@ -1,5 +1,20 @@
 [
   {
+    "id": "11",
+    "nombre": "Anillo Corona Azul Plata Ley 925 - Avance 2027",
+    "categoria": "Anillos plata 925",
+    "detalle": "9/19mm · 1,62 · Anillo Corona con Tres Circones Azules Corte Marquesa en Plata Fina Ley 925 (Talla 9 / 19 mm) Delicadeza y brillo con un aire romántico y sofisticado. Este anillo confeccionado en plata fina ley 925 prese",
+    "precio": 7000,
+    "stock": 1,
+    "imagen": "fotos/0011-anillo-corona-azul-plata-ley-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0011-anillo-corona-azul-plata-ley-925-avance-2027.webp"
+    ],
+    "fotos": [
+      "fotos/0011-anillo-corona-azul-plata-ley-925-avance-2027.webp"
+    ]
+  },
+  {
     "id": "12",
     "nombre": "Anillo Royal Circón Rubí Plata Ley 925 - Avance 2027",
     "categoria": "Anillos plata 925",
@@ -12,6 +27,21 @@
     ],
     "fotos": [
       "fotos/0012-anillo-royal-circ-n-rub-plata-ley-925-avance-2027.webp"
+    ]
+  },
+  {
+    "id": "13",
+    "nombre": "Anillo Sello León Plata 950 - Edición Colección 2027",
+    "categoria": "Anillos plata 925",
+    "detalle": "9/19mm · 14,02 · Anillo Sello León con Relieve 3D y Pavé en Plata Fina Ley 950 Maciza (Talla 9 / 19 mm) Carácter, peso y presencia inconfundible. Esta pieza de alta joyería masculina está confeccionada en Plata Fina Ley ",
+    "precio": 40000,
+    "stock": 1,
+    "imagen": "fotos/0013-anillo-sello-le-n-plata-950-edici-n-colecci-n-2027.webp",
+    "imagenes": [
+      "fotos/0013-anillo-sello-le-n-plata-950-edici-n-colecci-n-2027.webp"
+    ],
+    "fotos": [
+      "fotos/0013-anillo-sello-le-n-plata-950-edici-n-colecci-n-2027.webp"
     ]
   },
   {
