@@ -77,6 +77,21 @@
     ]
   },
   {
+    "id": "36",
+    "nombre": "Collar Escudo U. de Chile Plata Ley 925 - Avance 2027",
+    "categoria": "Collares y Gargantillas",
+    "detalle": "59 cm · 6,49 · Cadena Eslabón Roló + Colgante Escudo Universidad de Chile en Plata Fina Ley 925 (59 cm | 6,49 g) Identidad, peso y acabado de joyería real. Este conjunto en plata fina ley 925 combina una cadena de eslabó",
+    "precio": 20000,
+    "stock": 1,
+    "imagen": "fotos/0036-collar-escudo-u-de-chile-plata-ley-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0036-collar-escudo-u-de-chile-plata-ley-925-avance-2027.webp"
+    ],
+    "fotos": [
+      "fotos/0036-collar-escudo-u-de-chile-plata-ley-925-avance-2027.webp"
+    ]
+  },
+  {
     "id": "29",
     "nombre": "Collar Gota Cristal Plata Ley 925 - Avance 2027",
     "categoria": "Collares y Gargantillas",
@@ -108,21 +123,6 @@
     "fotos": [
       "fotos/0033-rosario-fino-plata-ley-925-avance-2027.webp",
       "fotos/0033-rosario-fino-plata-ley-925-avance-2027-2.webp"
-    ]
-  },
-  {
-    "id": "36",
-    "nombre": "Collar Escudo U. de Chile Plata Ley 925 - Avance 2027",
-    "categoria": "Joyeria",
-    "detalle": "59 cm · 6,49 · Cadena Eslabón Roló + Colgante Escudo Universidad de Chile en Plata Fina Ley 925 (59 cm | 6,49 g) Identidad, peso y acabado de joyería real. Este conjunto en plata fina ley 925 combina una cadena de eslabó",
-    "precio": 20000,
-    "stock": 1,
-    "imagen": "fotos/0036-collar-escudo-u-de-chile-plata-ley-925-avance-2027.webp",
-    "imagenes": [
-      "fotos/0036-collar-escudo-u-de-chile-plata-ley-925-avance-2027.webp"
-    ],
-    "fotos": [
-      "fotos/0036-collar-escudo-u-de-chile-plata-ley-925-avance-2027.webp"
     ]
   },
   {
