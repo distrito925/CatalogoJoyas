@@ -582,7 +582,7 @@
 
   <script src="./config.js"></script>
   <script>
-    const WHATSAPP_PHONE = (window.CATALOG_CONFIG?.whatsapp || "56900000000").replace(/\D/g, "");
+    const WHATSAPP_PHONE = (window.CATALOG_CONFIG?.whatsapp || "56937490045").replace(/\D/g, "");
     const CART_KEY = "d925_catalogo_elena_cart_v1";
 
     let allProducts = [];
@@ -770,7 +770,7 @@
       ].join("\n");
 
       cartWhatsappBtn.href = WHATSAPP_PHONE
-        ? `https://wa.me/${56937490045}?text=${encodeURIComponent(msg)}`
+        ? `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`
         : `https://wa.me/?text=${encodeURIComponent(msg)}`;
     }
 
