@@ -134,12 +134,29 @@
     "stock": 1,
     "imagen": "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027.webp",
     "imagenes": [
-      "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027-2.webp",
-      "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027.webp"
+      "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027.webp",
+      "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027-2.webp"
     ],
     "fotos": [
       "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027.webp",
       "fotos/0039-collar-tejido-veneciano-y-circ-n-verde-esmeralda-plata-925-avance-2027-2.webp"
+    ]
+  },
+  {
+    "id": "40",
+    "nombre": "Collar Tejido Veneciano y Trébol Rosa Plata 925 - Avance 2027",
+    "categoria": "Collares y Gargantillas",
+    "detalle": "50cm · 2,62",
+    "precio": 6000,
+    "stock": 1,
+    "imagen": "fotos/0040-collar-tejido-veneciano-y-tr-bol-rosa-plata-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0040-collar-tejido-veneciano-y-tr-bol-rosa-plata-925-avance-2027.webp",
+      "fotos/0040-collar-tejido-veneciano-y-tr-bol-rosa-plata-925-avance-2027-2.webp"
+    ],
+    "fotos": [
+      "fotos/0040-collar-tejido-veneciano-y-tr-bol-rosa-plata-925-avance-2027.webp",
+      "fotos/0040-collar-tejido-veneciano-y-tr-bol-rosa-plata-925-avance-2027-2.webp"
     ]
   },
   {
