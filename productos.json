@@ -234,20 +234,45 @@
     ]
   },
   {
+    "id": "42",
+    "nombre": "Pulsera Esclava con Placa Lisa Tejido Barbada Plata Ley 925 - Avance 2027",
+    "categoria": "Pulseras",
+    "detalle": "20cm · 8mm · 8,8 · Eleva tu estilo con esta clásica pulsera esclavaelaborada en Plata 925diseñada con un llamativo y resistente tejido barbada y una placa lisa ideal para grabar.Detalles técnicos:Material: Plata 925Largo",
+    "precio": 15000,
+    "stock": 1,
+    "imagen": "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027.webp",
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027-2.webp",
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027-3.webp",
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027-4.webp"
+    ],
+    "fotos": [
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027.webp",
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027-2.webp",
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027-3.webp",
+      "fotos/0042-pulsera-esclava-con-placa-lisa-tejido-barbada-plata-ley-925-avance-2027-4.webp"
+    ]
+  },
+  {
     "id": "41",
     "nombre": "Pulsera Tenis Corazón Verde Esmeralda Plata 925 - Avance 2027",
     "categoria": "Pulseras",
-    "detalle": "17+5cm · 6,42",
+    "detalle": "17+5cm · 6,42 · Elegante pulsera tipo tenis fabricada en Plata 925 destacada por una hermosa circonita cúbica central con corte de corazón en tono verde esmeralda, rodeada de brillantes circonitas cúbicas transparentes a",
     "precio": 13000,
     "stock": 2,
     "imagen": "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027.webp",
     "imagenes": [
       "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027.webp",
-      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-2.webp"
+      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-2.webp",
+      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-3.webp",
+      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-4.webp"
     ],
     "fotos": [
       "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027.webp",
-      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-2.webp"
+      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-2.webp",
+      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-3.webp",
+      "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-4.webp"
     ]
   },
   {
