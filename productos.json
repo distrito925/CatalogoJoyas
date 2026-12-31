@@ -251,6 +251,21 @@
     ]
   },
   {
+    "id": "32",
+    "nombre": "Pulsera Tenis Corazón Azul Plata 925 - Avance 2027",
+    "categoria": "Pulseras",
+    "detalle": "18+5cm · 3,99 · Pulsera Tenis / Riviera con Corazón Central Azul Zafiro y Cristales Aguamarina en Plata Fina Ley 925 (18 + 5 cm) Sofisticación, color intenso y destello continuo en una sola pieza. Esta pulsera estilo ten",
+    "precio": 6490,
+    "stock": 1,
+    "imagen": "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp"
+    ],
+    "fotos": [
+      "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp"
+    ]
+  },
+  {
     "id": "41",
     "nombre": "Pulsera Tenis Corazón Verde Esmeralda Plata 925 - Avance 2027",
     "categoria": "Pulseras",
@@ -284,21 +299,6 @@
     ],
     "fotos": [
       "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp"
-    ]
-  },
-  {
-    "id": "32",
-    "nombre": "Pulsera Tenis Corazón Azul Plata 925 - Avance 2027",
-    "categoria": "Pulseras Plata",
-    "detalle": "18+5cm · 3,99 · Pulsera Tenis / Riviera con Corazón Central Azul Zafiro y Cristales Aguamarina en Plata Fina Ley 925 (18 + 5 cm) Sofisticación, color intenso y destello continuo en una sola pieza. Esta pulsera estilo ten",
-    "precio": 6490,
-    "stock": 1,
-    "imagen": "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp",
-    "imagenes": [
-      "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp"
-    ],
-    "fotos": [
-      "fotos/0032-pulsera-tenis-coraz-n-azul-plata-925-avance-2027.webp"
     ]
   },
   {
