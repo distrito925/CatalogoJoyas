@@ -302,6 +302,23 @@
     ]
   },
   {
+    "id": "43",
+    "nombre": "Pulsera Tenis Trébol Negro Plata 925 - Avance 2027",
+    "categoria": "Pulseras",
+    "detalle": "3mm · 18+5cm · 4,5",
+    "precio": 9000,
+    "stock": 2,
+    "imagen": "fotos/0043-pulsera-tenis-tr-bol-negro-plata-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0043-pulsera-tenis-tr-bol-negro-plata-925-avance-2027.webp",
+      "fotos/0043-pulsera-tenis-tr-bol-negro-plata-925-avance-2027-2.webp"
+    ],
+    "fotos": [
+      "fotos/0043-pulsera-tenis-tr-bol-negro-plata-925-avance-2027.webp",
+      "fotos/0043-pulsera-tenis-tr-bol-negro-plata-925-avance-2027-2.webp"
+    ]
+  },
+  {
     "id": "14",
     "nombre": "Argollas Huggies Caladas Filigrana Plata Ley 925 - Avance 2027",
     "categoria": "aros de plata",
