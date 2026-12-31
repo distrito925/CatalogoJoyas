@@ -234,6 +234,21 @@
     ]
   },
   {
+    "id": "30",
+    "nombre": "Pulsera Bismark Unisex Plata Ley 925 - Avance 2027",
+    "categoria": "Pulseras",
+    "detalle": "21cm x 5mm · 3,88 · Pulsera Tejido Bismark Plano en Plata Fina Ley 925 (21 cm × 5 mm) Geometría precisa, fluidez y carácter atemporal. Esta pulsera confeccionada en plata fina ley 925 destaca por su clásico tejido Bismar",
+    "precio": 14990,
+    "stock": 1,
+    "imagen": "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp",
+    "imagenes": [
+      "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp"
+    ],
+    "fotos": [
+      "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp"
+    ]
+  },
+  {
     "id": "42",
     "nombre": "Pulsera Esclava con Placa Lisa Tejido Barbada Plata Ley 925 - Avance 2027",
     "categoria": "Pulseras",
@@ -284,21 +299,6 @@
       "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-2.webp",
       "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-3.webp",
       "fotos/0041-pulsera-tenis-coraz-n-verde-esmeralda-plata-925-avance-2027-4.webp"
-    ]
-  },
-  {
-    "id": "30",
-    "nombre": "Pulsera Bismark Unisex Plata Ley 925 - Avance 2027",
-    "categoria": "Pulseras Plata",
-    "detalle": "21cm x 5mm · 3,88 · Pulsera Tejido Bismark Plano en Plata Fina Ley 925 (21 cm × 5 mm) Geometría precisa, fluidez y carácter atemporal. Esta pulsera confeccionada en plata fina ley 925 destaca por su clásico tejido Bismar",
-    "precio": 14990,
-    "stock": 1,
-    "imagen": "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp",
-    "imagenes": [
-      "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp"
-    ],
-    "fotos": [
-      "fotos/0030-pulsera-bismark-unisex-plata-ley-925-avance-2027.webp"
     ]
   },
   {
